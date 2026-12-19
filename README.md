@@ -1,9 +1,9 @@
 <p align="center"><sub>BARROS SPATIAL &nbsp; / &nbsp; ALPINE ARCHITECTURE</sub></p>
 <h1 align="center">Aether Observatory — Ascendant</h1>
 <p align="center"><strong>From a fireside seat to the opening in the dome.</strong></p>
-<p align="center"><a href="https://apotheosys1982.github.io/aether-observatory/"><img src="docs/badges/launch.svg" alt="Explore in browser"></a> &nbsp; <a href="https://apotheosys1982.github.io/aether-observatory/watch.html"><img src="docs/badges/watch.svg" alt="Watch 38 seconds"></a> &nbsp; <a href="https://github.com/Apotheosys1982/aether-observatory/raw/refs/heads/main/docs/index.html"><img src="docs/badges/download.svg" alt="Download 49.40 MB"></a></p>
+<p align="center"><a href="https://barros-aether-observatory.netlify.app/"><img src="docs/badges/launch.svg" alt="Explore in browser"></a> &nbsp; <a href="https://apotheosys1982.github.io/aether-observatory/watch.html"><img src="docs/badges/watch.svg" alt="Watch 38 seconds"></a> &nbsp; <a href="https://github.com/Apotheosys1982/aether-observatory/raw/refs/heads/main/docs/index.html"><img src="docs/badges/download.svg" alt="Download 49.40 MB"></a></p>
 
-[![The observatory and dome on their rocky summit](docs/cover.jpg)](https://apotheosys1982.github.io/aether-observatory/)
+[![The observatory and dome on their rocky summit](docs/cover.jpg)](https://barros-aether-observatory.netlify.app/)
 
 Start in the lounge and walk through the opening between the bookshelves. Follow the telescope up to the slit in the dome, then turn around and step onto the terrace for the entire ridgeline.
 
